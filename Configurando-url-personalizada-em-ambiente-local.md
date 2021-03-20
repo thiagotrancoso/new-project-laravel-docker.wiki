@@ -15,7 +15,7 @@ Abra o arquivo
 nano meu-site.conf
 ```
 
-Procure as ocorrências de `localhost` e substitua por `meu-site`
+Procure as ocorrências de `localhost` e substitua por `meu-site.test`
 Salve e feche o arquivo
 
 ## Parte 2 - No Windows
