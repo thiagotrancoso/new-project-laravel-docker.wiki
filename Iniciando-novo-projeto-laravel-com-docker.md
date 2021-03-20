@@ -58,7 +58,7 @@ rm -rf www
 ```
 
 Faça o download do Laravel  
-O laravel ficará dentro da pasta `www`
+O laravel ficará dentro da pasta `meu_projeto/www`
 ```bash
 # Opção 1
 curl -s https://laravel.build/www | bash
