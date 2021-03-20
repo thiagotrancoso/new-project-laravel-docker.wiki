@@ -6,13 +6,13 @@ cd ~/projetos/meu_projeto/nginx
 
 Faça uma cópia do arquivo `default.conf`
 ```
-cp default.conf meu-site.test.conf
+cp default.conf meu-site.conf
 ```
 > Mantenha a extensão `.conf`
 
 Abra o arquivo
 ```
-nano meu-site.test.conf
+nano meu-site.conf
 ```
 
 Procure as ocorrências de `localhost` e substitua por `meu-site`
