@@ -25,7 +25,7 @@ php:
   build:
     args:
       uid: 1000
-      user: thiago # Altere o "thiago" para o nome de usuário da máquina host
+      user: usuário_da_máquina_host # Altere o "usuário_da_máquina_host" para o nome de usuário da máquina host
 ```
 
 > No arquivo `docker-compose.yml`, adicione ou remova serviços de acordo com sua necessidade.
