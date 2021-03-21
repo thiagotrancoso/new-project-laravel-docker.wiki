@@ -1,37 +1,27 @@
 ## Parte 1 - No WSL - Linux
-Entre na pasta `nginx` que está dentro da pasta do seu projeto
-```
-cd ~/projetos/meu_projeto/nginx
-```
+Entre na pasta `docker/nginx` que está dentro da pasta do seu projeto.
 
-Faça uma cópia do arquivo `default.conf`
-```
-cp default.conf meu-site.conf
-```
-> Mantenha a extensão `.conf`
+Faça uma cópia do arquivo `default.conf`.
 
-Abra o arquivo
-```
-nano meu-site.conf
-```
+Renomeie a cópia para `meu-site.test.conf`. _(Mantenha a extensão `.conf`)_
 
-Procure as ocorrências de `localhost` e substitua por `meu-site.test`
-Salve e feche o arquivo
+Abra o arquivo `meu-site.test.conf`.
+
+Procure as ocorrências de `localhost` e substitua por `meu-site.test`.
+
+Salve e feche o arquivo.
 
 ## Parte 2 - No Windows
-Entre na pasta abaixo
-```
-C:\Windows\System32\drivers\etc
-```
+Entre na pasta `C:\Windows\System32\drivers\etc`.
 
-Abra o arquivo `hosts` com seu editor de texto preferido em modo administrador
+Abra o arquivo `hosts` com seu editor de texto preferido em modo administrador.
 
-No final do arquivo adicione a linha abaixo
+No final do arquivo adicione a linha abaixo.
 ```
 127.0.0.1    meu-site.test
 ```
 
-Reinicie os containers
+Reinicie os containers.
 ```bash
 docker-compose restart
 ```
